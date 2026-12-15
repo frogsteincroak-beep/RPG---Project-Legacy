@@ -1,0 +1,220 @@
+RPG ROGUELITE URBANO - BANCO DE IMAGENS (GUIA PARA A IA)
+=========================================================
+
+Este pacote contem as imagens originais do documento/site do jogo,
+baixadas sem perda de qualidade, para uso como banco de dados na
+criacao do prototipo. Total de arquivos de imagem neste pacote: 107.
+
+REGRAS DE QUALIDADE (obrigatorias)
+- Use estes arquivos originais. Nao tire screenshot, nao recorte da tela,
+  nao baixe miniatura.
+- Nao recomprima, nao redimensione para baixo, nao converta com perda,
+  nao recolora e nao gere substitutos das artes aprovadas.
+- Se a engine exigir outro formato, converta a partir do original sem
+  perda (ex.: WebP -> PNG) e guarde o original junto.
+- Mantenha os nomes de arquivo exatamente como estao: e pelo nome que o
+  documento, o manifest.json e o codigo se referenciam.
+- Se um arquivo faltar ou um nome nao bater com o manifest, pare e avise
+  em vez de inventar/recortar uma imagem parecida.
+
+ONDE COLOCAR NO PROJETO
+Preserve esta estrutura dentro da pasta de assets do jogo:
+  assets/01-personagens-padrao/  -> Menu de selecao de personagem (personagem sem Legado equipado).
+  assets/02-roupas-legados/  -> Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.
+  assets/03-simbolos-legados/  -> Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.
+  assets/04-selos-elementais/  -> Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.
+  assets/05-icones-habilidades/  -> Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).
+  assets/06-referencias-e-paleta/  -> Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.
+Se a engine exigir outra pasta, mova as pastas inteiras, sem renomear
+os arquivos. Padroes de nome: {personagem}-{legado}-{tema}.webp,
+{personagem}-padrao.webp, simbolo-{legado}-{tema}.webp,
+selo-{tipo}.webp, icone-{legado}-{custo}-{habilidade}.webp e variantes
+da mutavel icone-{primario}-{custo}-{mutavel}--{secundario}.webp.
+
+PALETA OFICIAL DOS NUMEROS DE DANO (fechada em 13/12/2026, por enquanto)
+Numero sobre o alvo, conforme o tipo do dano. Mesma fonte pixel para
+todos, contorno escuro fino (1px), SEM sinal de + ou -, SEM enfeites
+ao redor. So o gradiente muda. Nao recolorir sem Matheus pedir.
+  Fisico (cinza escuro fosco): #D1D5DB -> #8A9199 -> #4B5158
+  Sagrado (dourado brilhante): #FFF3B0 -> #FFC400 -> #E8890C
+  Nao Elemental (prateado brilhante): #FFFFFF -> #E8EEF5 -> #AEB9C6 -> #F8FAFC
+  Gelo: #A5F3FC -> #38BDF8 -> #818CF8
+  Raio (amarelo vivo + ciano, aprovado): #FFE600 -> #00E5FF -> #00E5A0
+  Fogo (amarelo/laranja vivo/vermelho): #FFEA00 -> #FF7A00 -> #E10600
+  Terra (cobre avermelhado/marrom): #E8A06A -> #B87333 -> #8C3B1B -> #5C2E14
+  Trevas (roxo/vinho escuro): #C084FC -> #7C3AED -> #581C3A
+  Botanico (verde, aprovado): #BEF264 -> #22C55E -> #15803D
+  Agua (azul com roxo na base): #67E8F9 -> #2563EB -> #7C3AED
+  Sorte (arco-iris, aprovado): #FF3B30 -> #FF9500 -> #FFCC00 -> #34C759 -> #0A84FF -> #BF5AF2
+Mana/Fluxo nao e elemento: usa a cor do elemento emprestado; sem
+elemento, usa o Nao Elemental prateado.
+
+EXIBICAO PADRONIZADA DOS PERSONAGENS
+Os originais tem dimensoes diferentes: Ren 640x960, Leo/Melody/Serah
+640x1280 e Melody da Rebeldia 640x693. Ao exibir (selecao, cartas,
+galerias), normalize PELA ALTURA: mesma altura para os quatro, pes
+alinhados na mesma baseline, sem cortar cabeca nem pes e sem esticar
+a imagem (no site: moldura 1:2 com a base alinhada). Nunca corrija
+isso editando/redimensionando o arquivo original.
+
+ICONES DE HABILIDADE E VARIANTES DA MUTAVEL (padrao 14/12/2026)
+- Padrao de arquivo: QUADRADO completo e centralizado, caixa inteira
+  (parte de baixo incluida), sem cortar nem esticar. Padrao do Raio
+  em Cadeia aprovado, aplicado aos 20 icones da Fase 1.
+- Metodo de mostrar o Secundario nas variantes: FECHADO por
+  Matheus em 14/12/2026 - mesmo desenho-mestre reconhecivel,
+  paleta do Secundario aplicada na IMAGEM TODA (nao so em
+  partes) e elemento do Secundario TRANSBORDANDO/dominando o
+  icone a partir do CANTO INFERIOR DIREITO (posicao fixa: fogo
+  na Rebeldia, gelo no Resoluto, raios na Atitude). Sem escrita,
+  sem redesenhar/desfigurar o icone. Nos outros, fazer bem
+  parecido com as 4 aprovadas do Raio em Cadeia.
+- Cada icone e um arquivo separado. Nao existe folha com os 5 icones
+  juntos (removidas); nao recrie folha nem recorte icone de prancha.
+- Imutaveis (1/2/4/5): 1 icone cada. A mutavel (custo 3; Resiliencia
+  30% HP, Rebeldia 6, Fluxo gasto opcional) tera 12 VARIANTES do
+  mesmo desenho, uma por Legado Secundario (incluindo A+A).
+- Mesmo desenho sempre: silhueta, composicao, enquadramento e borda
+  identicos ao desenho-mestre (icone atual da mutavel).
+- Paleta do Secundario na imagem toda (desenho inteiro, sobre o
+  fundo escuro do icone). Nao aplicar a paleta so em partes.
+- Elemento do Secundario transbordando do canto inferior
+  direito (ex.: Atitude raios, Resiliencia impacto branco/
+  vermelho, Resoluto gelo, Rebeldia chama, Cultivo broto/folhas,
+  Vinculo fita/coracao, Mares onda/espuma, Fluxo espiral de
+  Mana neon). Nao e selo/simbolo colado no canto.
+- A+A segue o mesmo padrao: paleta do proprio Legado na imagem
+  toda + elemento dele transbordando do canto inferior direito.
+- SEM ESCRITA NENHUMA: o arquivo e so o icone (vale para os icones
+  atuais e para as variantes). Nada de custo, nome da ressonancia
+  ou qualquer texto dentro/embaixo do desenho; custo e nome ficam
+  na descricao/interface ao lado do icone.
+- Nome do arquivo: icone-{primario}-{custo}-{mutavel}--{secundario}.webp
+  (ex.: icone-atitude-3-raio-em-cadeia--resoluto.webp). Um arquivo
+  por variante; prancha das 12 e so revisao, nao entra no banco.
+- Estado: 5 variantes SALVAS (14/12/2026): Raio em Cadeia +
+  Atitude/Resiliencia/Resoluto/Rebeldia (4/12, aprovadas) e
+  No Pain No Gain + Atitude (1/12, por enquanto, com as bordas
+  pretas como estava - versao sem bordas descartada). Restam
+  8 Secundarios do Raio em Cadeia, 11 do No Pain No Gain e as
+  variantes dos outros mutaveis da Fase 1 (Cristais de Gelo,
+  Bola de Fogo), bem
+  parecidas com as aprovadas, um Legado por vez, com revisao de
+  Matheus. Regra completa: documento, aba Artes e simbolos.
+
+FRAQUEZAS EM COMBATE
+Nao colocar selo de fraqueza embaixo do nome de cada inimigo. O
+indicador de quem e fraco a que fica num desenho padronizado sem
+fundo, num canto da tela, ocupando pouco espaco (desenho a definir).
+
+ARQUIVOS NESTE PACOTE
+  01-personagens-padrao/leo-padrao.webp  -  Leo, roupa padrão
+  01-personagens-padrao/melody-padrao.webp  -  Melody, roupa padrão
+  01-personagens-padrao/ren-padrao.webp  -  Ren, roupa padrão
+  01-personagens-padrao/serah-padrao.webp  -  Serah, roupa padrão
+  02-roupas-legados/leo-atitude-futurista.webp  -  Leo com o Legado Atitude
+  02-roupas-legados/leo-cultivo-fazendeiro.webp  -  Leo com o Legado Cultivo
+  02-roupas-legados/leo-fluxo-streetwear.webp  -  Leo com o Legado Fluxo
+  02-roupas-legados/leo-fortuna-terno.webp  -  Leo com o Legado Fortuna
+  02-roupas-legados/leo-fundacao-construtor.webp  -  Leo com o Legado Fundação
+  02-roupas-legados/leo-mares-praia.webp  -  Leo com o Legado Marés
+  02-roupas-legados/leo-rebeldia-roqueiro.webp  -  Leo com o Legado Rebeldia
+  02-roupas-legados/leo-renovacao-ano-novo.webp  -  Leo com o Legado Renovação
+  02-roupas-legados/leo-resiliencia-musculacao.webp  -  Leo com o Legado Resiliência
+  02-roupas-legados/leo-resoluto-inverno.webp  -  Leo com o Legado Resoluto
+  02-roupas-legados/leo-sombras-gotico.webp  -  Leo com o Legado Sombras
+  02-roupas-legados/leo-vinculo-festa.webp  -  Leo com o Legado Vínculo
+  02-roupas-legados/melody-atitude-futurista.webp  -  Melody com o Legado Atitude
+  02-roupas-legados/melody-cultivo-fazendeiro.webp  -  Melody com o Legado Cultivo
+  02-roupas-legados/melody-fluxo-streetwear.webp  -  Melody com o Legado Fluxo
+  02-roupas-legados/melody-fortuna-terno.webp  -  Melody com o Legado Fortuna
+  02-roupas-legados/melody-fundacao-construtor.webp  -  Melody com o Legado Fundação
+  02-roupas-legados/melody-mares-praia.webp  -  Melody com o Legado Marés
+  02-roupas-legados/melody-rebeldia-roqueiro.webp  -  Melody com o Legado Rebeldia
+  02-roupas-legados/melody-renovacao-ano-novo.webp  -  Melody com o Legado Renovação
+  02-roupas-legados/melody-resiliencia-musculacao.webp  -  Melody com o Legado Resiliência
+  02-roupas-legados/melody-resoluto-inverno.webp  -  Melody com o Legado Resoluto
+  02-roupas-legados/melody-sombras-gotico.webp  -  Melody com o Legado Sombras
+  02-roupas-legados/melody-vinculo-festa.webp  -  Melody com o Legado Vínculo
+  02-roupas-legados/ren-atitude-futurista.webp  -  Ren com o Legado Atitude
+  02-roupas-legados/ren-cultivo-fazendeiro.webp  -  Ren com o Legado Cultivo
+  02-roupas-legados/ren-fluxo-streetwear.webp  -  Ren com o Legado Fluxo
+  02-roupas-legados/ren-fortuna-terno.webp  -  Ren com o Legado Fortuna
+  02-roupas-legados/ren-fundacao-construtor.webp  -  Ren com o Legado Fundação
+  02-roupas-legados/ren-mares-praia.webp  -  Ren com o Legado Marés
+  02-roupas-legados/ren-rebeldia-roqueiro.webp  -  Ren com o Legado Rebeldia
+  02-roupas-legados/ren-renovacao-ano-novo.webp  -  Ren com o Legado Renovação
+  02-roupas-legados/ren-resiliencia-musculacao.webp  -  Ren com o Legado Resiliência
+  02-roupas-legados/ren-resoluto-inverno.webp  -  Ren com o Legado Resoluto
+  02-roupas-legados/ren-sombras-gotico.webp  -  Ren com o Legado Sombras
+  02-roupas-legados/ren-vinculo-festa.webp  -  Ren com o Legado Vínculo
+  02-roupas-legados/serah-atitude-futurista.webp  -  Serah com o Legado Atitude
+  02-roupas-legados/serah-cultivo-fazendeiro.webp  -  Serah com o Legado Cultivo
+  02-roupas-legados/serah-fluxo-streetwear.webp  -  Serah com o Legado Fluxo
+  02-roupas-legados/serah-fortuna-terno.webp  -  Serah com o Legado Fortuna
+  02-roupas-legados/serah-fundacao-construtor.webp  -  Serah com o Legado Fundação
+  02-roupas-legados/serah-mares-praia.webp  -  Serah com o Legado Marés
+  02-roupas-legados/serah-rebeldia-roqueiro.webp  -  Serah com o Legado Rebeldia
+  02-roupas-legados/serah-renovacao-ano-novo.webp  -  Serah com o Legado Renovação
+  02-roupas-legados/serah-resiliencia-musculacao.webp  -  Serah com o Legado Resiliência
+  02-roupas-legados/serah-resoluto-inverno.webp  -  Serah com o Legado Resoluto
+  02-roupas-legados/serah-sombras-gotico.webp  -  Serah com o Legado Sombras
+  02-roupas-legados/serah-vinculo-festa.webp  -  Serah com o Legado Vínculo
+  03-simbolos-legados/simbolo-atitude-futurista.webp  -  Símbolo do Legado Atitude
+  03-simbolos-legados/simbolo-cultivo-fazendeiro.webp  -  Símbolo do Legado Cultivo
+  03-simbolos-legados/simbolo-fluxo-streetwear.webp  -  Símbolo do Legado Fluxo
+  03-simbolos-legados/simbolo-fortuna-terno.webp  -  Símbolo do Legado Fortuna
+  03-simbolos-legados/simbolo-fundacao-construtor.webp  -  Símbolo do Legado Fundação
+  03-simbolos-legados/simbolo-mares-praia.webp  -  Símbolo do Legado Marés
+  03-simbolos-legados/simbolo-rebeldia-roqueiro.webp  -  Símbolo do Legado Rebeldia
+  03-simbolos-legados/simbolo-renovacao-ano-novo.webp  -  Símbolo do Legado Renovação
+  03-simbolos-legados/simbolo-resiliencia-musculacao.webp  -  Símbolo do Legado Resiliência
+  03-simbolos-legados/simbolo-resoluto-inverno.webp  -  Símbolo do Legado Resoluto
+  03-simbolos-legados/simbolo-sem-legado.webp  -  Símbolo sem Legado: carta vazia com círculo vazio
+  03-simbolos-legados/simbolo-sombras-gotico.webp  -  Símbolo do Legado Sombras
+  03-simbolos-legados/simbolo-vinculo-festa.webp  -  Símbolo do Legado Vínculo
+  04-selos-elementais/selo-agua.webp  -  Selo de Água
+  04-selos-elementais/selo-botanico.webp  -  Selo Botânico
+  04-selos-elementais/selo-fisico.webp  -  Selo Físico
+  04-selos-elementais/selo-fogo.webp  -  Selo de Fogo
+  04-selos-elementais/selo-gelo.webp  -  Selo de Gelo
+  04-selos-elementais/selo-nao-elemental.webp  -  Selo Não Elemental
+  04-selos-elementais/selo-raio.webp  -  Selo de Raio
+  04-selos-elementais/selo-sagrado.webp  -  Selo Sagrado
+  04-selos-elementais/selo-sorte.webp  -  Selo de Sorte
+  04-selos-elementais/selo-terra.webp  -  Selo de Terra
+  04-selos-elementais/selo-trevas.webp  -  Selo de Trevas
+  04-selos-elementais/selos-elementais.webp  -  Prancha dos 11 símbolos elementais com nomes
+  05-icones-habilidades/icone-atitude-1-faisca-condutora.webp  -  Ícone de 1 Mana: Faísca Condutora, raio simples amarelo
+  05-icones-habilidades/icone-atitude-2-passo-voltaico.webp  -  Ícone de 2 Mana: Passo Voltaico, pegada elétrica
+  05-icones-habilidades/icone-atitude-3-raio-em-cadeia--atitude.webp  -  Variante aprovada: Raio em Cadeia (Atitude) + Atitude — raios amarelo/ciano transbordando no canto inferior direito, sem escrita
+  05-icones-habilidades/icone-atitude-3-raio-em-cadeia--rebeldia.webp  -  Variante aprovada: Raio em Cadeia (Atitude) + Rebeldia — paleta de fogo na imagem toda, chamas transbordando no canto inferior direito, sem escrita
+  05-icones-habilidades/icone-atitude-3-raio-em-cadeia--resiliencia.webp  -  Variante aprovada: Raio em Cadeia (Atitude) + Resiliência — paleta branco/azul/vermelho na imagem toda, impacto vermelho transbordando no canto inferior direito, sem escrita
+  05-icones-habilidades/icone-atitude-3-raio-em-cadeia--resoluto.webp  -  Variante aprovada: Raio em Cadeia (Atitude) + Resoluto — paleta do Resoluto na imagem toda, gelo transbordando no canto inferior direito, sem escrita
+  05-icones-habilidades/icone-atitude-3-raio-em-cadeia.webp  -  Ícone de 3 Mana: Raio em Cadeia, elos de corrente com raios
+  05-icones-habilidades/icone-atitude-4-sobrecarga-em-rede.webp  -  Ícone de 4 Mana: Sobrecarga em Rede, nós ligados em rede
+  05-icones-habilidades/icone-atitude-5-descarga-final.webp  -  Ícone de 5 Mana: Descarga Final, rede explodindo em raios
+  05-icones-habilidades/icone-rebeldia-10-nova-flare.webp  -  Ícone de 10 Mana: Nova Flare, explosão de estrela em chamas
+  05-icones-habilidades/icone-rebeldia-2-fagulha-rebelde.webp  -  Ícone de 2 Mana: Fagulha Rebelde, chama de fogo simples
+  05-icones-habilidades/icone-rebeldia-4-incendio.webp  -  Ícone de 4 Mana: Incêndio, parede de chamas se espalhando
+  05-icones-habilidades/icone-rebeldia-6-bola-de-fogo.webp  -  Ícone de 6 Mana: Bola de Fogo, grande esfera de fogo
+  05-icones-habilidades/icone-rebeldia-8-combustao-controlada.webp  -  Ícone de 8 Mana: Combustão Controlada, engrenagem em chamas
+  05-icones-habilidades/icone-resiliencia-1-aquecimento.webp  -  Ícone de 10% HP: Aquecimento, haltere branco sobre fundo azul escuro
+  05-icones-habilidades/icone-resiliencia-2-serie-pesada.webp  -  Ícone de 20% HP: Série Pesada, halteres azuis cruzados sobre fundo azul escuro
+  05-icones-habilidades/icone-resiliencia-3-no-pain-no-gain--atitude.webp  -  Variante salva por enquanto: No Pain, No Gain (Resiliência) + Atitude — coração e haltere do desenho-mestre na paleta amarelo/ciano da Atitude, raios transbordando no canto inferior direito, bordas pretas mantidas, sem escrita
+  05-icones-habilidades/icone-resiliencia-3-no-pain-no-gain.webp  -  Ícone de 30% HP: No Pain No Gain, coração vermelho com curativo sobre haltere, fundo azul escuro
+  05-icones-habilidades/icone-resiliencia-4-falha-muscular.webp  -  Ícone de 40% HP: Falha Muscular, peso rachado sobre fundo azul escuro
+  05-icones-habilidades/icone-resiliencia-5-corpo-no-limite.webp  -  Ícone de 50% HP: Corpo no Limite, haltere pesado com energia vermelha sobre fundo azul escuro
+  05-icones-habilidades/icone-resoluto-1-lasca-de-gelo.webp  -  Ícone de 1 Mana: Lasca de Gelo, lasca de gelo azul sobre fundo azul-marinho
+  05-icones-habilidades/icone-resoluto-2-muralha-fria.webp  -  Ícone de 2 Mana: Muralha Fria, parede de blocos de gelo sobre fundo azul-marinho
+  05-icones-habilidades/icone-resoluto-3-cristais-de-gelo.webp  -  Ícone de 3 Mana: Cristais de Gelo, dois cristais de gelo sobre fundo azul-marinho
+  05-icones-habilidades/icone-resoluto-4-nevasca-dirigida.webp  -  Ícone de 4 Mana: Nevasca Dirigida, floco de neve com vento sobre fundo azul-marinho
+  05-icones-habilidades/icone-resoluto-5-sentenca-glacial.webp  -  Ícone de 5 Mana: Sentença Glacial, grande cristal de gelo em círculo rúnico sobre fundo azul-marinho
+  06-referencias-e-paleta/cena-fixa-colorida.webp  -  Conceito de cena fixa colorida de rua, estilo quadrinhos/grafite
+  06-referencias-e-paleta/combate-omori-limpo.webp  -  Conceito de combate limpo estilo Omori: rua colorida, inimigos no centro, cartas dos personagens embaixo
+  06-referencias-e-paleta/combate-prototipos-4.webp  -  Quatro conceitos de tela de combate explorados
+  06-referencias-e-paleta/legados-todos-65.webp  -  Prancha com todas as 65 artes dos Legados
+  06-referencias-e-paleta/numeros-dano-paleta.webp  -  Prancha aprovada dos números de dano por elemento, padrão técnico pixel sem enfeites
+
+Detalhes completos: documento do jogo, aba "Guia para IA" (secoes 4 e
+4B) e Gameplay 2.4/2.4.1.

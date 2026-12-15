@@ -1,0 +1,768 @@
+{
+  "total": 107,
+  "arquivos": [
+    {
+      "arquivo": "leo-padrao.webp",
+      "pasta_no_zip": "01-personagens-padrao",
+      "categoria": "Personagens padrao",
+      "onde_usar": "Menu de selecao de personagem (personagem sem Legado equipado).",
+      "descricao": "Leo, roupa padrão"
+    },
+    {
+      "arquivo": "melody-padrao.webp",
+      "pasta_no_zip": "01-personagens-padrao",
+      "categoria": "Personagens padrao",
+      "onde_usar": "Menu de selecao de personagem (personagem sem Legado equipado).",
+      "descricao": "Melody, roupa padrão"
+    },
+    {
+      "arquivo": "ren-padrao.webp",
+      "pasta_no_zip": "01-personagens-padrao",
+      "categoria": "Personagens padrao",
+      "onde_usar": "Menu de selecao de personagem (personagem sem Legado equipado).",
+      "descricao": "Ren, roupa padrão"
+    },
+    {
+      "arquivo": "serah-padrao.webp",
+      "pasta_no_zip": "01-personagens-padrao",
+      "categoria": "Personagens padrao",
+      "onde_usar": "Menu de selecao de personagem (personagem sem Legado equipado).",
+      "descricao": "Serah, roupa padrão"
+    },
+    {
+      "arquivo": "leo-atitude-futurista.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Atitude"
+    },
+    {
+      "arquivo": "leo-cultivo-fazendeiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Cultivo"
+    },
+    {
+      "arquivo": "leo-fluxo-streetwear.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Fluxo"
+    },
+    {
+      "arquivo": "leo-fortuna-terno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Fortuna"
+    },
+    {
+      "arquivo": "leo-fundacao-construtor.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Fundação"
+    },
+    {
+      "arquivo": "leo-mares-praia.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Marés"
+    },
+    {
+      "arquivo": "leo-rebeldia-roqueiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Rebeldia"
+    },
+    {
+      "arquivo": "leo-renovacao-ano-novo.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Renovação"
+    },
+    {
+      "arquivo": "leo-resiliencia-musculacao.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Resiliência"
+    },
+    {
+      "arquivo": "leo-resoluto-inverno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Resoluto"
+    },
+    {
+      "arquivo": "leo-sombras-gotico.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Sombras"
+    },
+    {
+      "arquivo": "leo-vinculo-festa.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Leo com o Legado Vínculo"
+    },
+    {
+      "arquivo": "melody-atitude-futurista.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Atitude"
+    },
+    {
+      "arquivo": "melody-cultivo-fazendeiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Cultivo"
+    },
+    {
+      "arquivo": "melody-fluxo-streetwear.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Fluxo"
+    },
+    {
+      "arquivo": "melody-fortuna-terno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Fortuna"
+    },
+    {
+      "arquivo": "melody-fundacao-construtor.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Fundação"
+    },
+    {
+      "arquivo": "melody-mares-praia.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Marés"
+    },
+    {
+      "arquivo": "melody-rebeldia-roqueiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Rebeldia"
+    },
+    {
+      "arquivo": "melody-renovacao-ano-novo.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Renovação"
+    },
+    {
+      "arquivo": "melody-resiliencia-musculacao.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Resiliência"
+    },
+    {
+      "arquivo": "melody-resoluto-inverno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Resoluto"
+    },
+    {
+      "arquivo": "melody-sombras-gotico.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Sombras"
+    },
+    {
+      "arquivo": "melody-vinculo-festa.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Melody com o Legado Vínculo"
+    },
+    {
+      "arquivo": "ren-atitude-futurista.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Atitude"
+    },
+    {
+      "arquivo": "ren-cultivo-fazendeiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Cultivo"
+    },
+    {
+      "arquivo": "ren-fluxo-streetwear.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Fluxo"
+    },
+    {
+      "arquivo": "ren-fortuna-terno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Fortuna"
+    },
+    {
+      "arquivo": "ren-fundacao-construtor.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Fundação"
+    },
+    {
+      "arquivo": "ren-mares-praia.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Marés"
+    },
+    {
+      "arquivo": "ren-rebeldia-roqueiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Rebeldia"
+    },
+    {
+      "arquivo": "ren-renovacao-ano-novo.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Renovação"
+    },
+    {
+      "arquivo": "ren-resiliencia-musculacao.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Resiliência"
+    },
+    {
+      "arquivo": "ren-resoluto-inverno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Resoluto"
+    },
+    {
+      "arquivo": "ren-sombras-gotico.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Sombras"
+    },
+    {
+      "arquivo": "ren-vinculo-festa.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Ren com o Legado Vínculo"
+    },
+    {
+      "arquivo": "serah-atitude-futurista.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Atitude"
+    },
+    {
+      "arquivo": "serah-cultivo-fazendeiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Cultivo"
+    },
+    {
+      "arquivo": "serah-fluxo-streetwear.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Fluxo"
+    },
+    {
+      "arquivo": "serah-fortuna-terno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Fortuna"
+    },
+    {
+      "arquivo": "serah-fundacao-construtor.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Fundação"
+    },
+    {
+      "arquivo": "serah-mares-praia.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Marés"
+    },
+    {
+      "arquivo": "serah-rebeldia-roqueiro.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Rebeldia"
+    },
+    {
+      "arquivo": "serah-renovacao-ano-novo.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Renovação"
+    },
+    {
+      "arquivo": "serah-resiliencia-musculacao.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Resiliência"
+    },
+    {
+      "arquivo": "serah-resoluto-inverno.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Resoluto"
+    },
+    {
+      "arquivo": "serah-sombras-gotico.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Sombras"
+    },
+    {
+      "arquivo": "serah-vinculo-festa.webp",
+      "pasta_no_zip": "02-roupas-legados",
+      "categoria": "Roupas dos Legados",
+      "onde_usar": "Carta do personagem em combate quando este Legado e o Primario equipado, em destaque.",
+      "descricao": "Serah com o Legado Vínculo"
+    },
+    {
+      "arquivo": "simbolo-atitude-futurista.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Atitude"
+    },
+    {
+      "arquivo": "simbolo-cultivo-fazendeiro.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Cultivo"
+    },
+    {
+      "arquivo": "simbolo-fluxo-streetwear.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Fluxo"
+    },
+    {
+      "arquivo": "simbolo-fortuna-terno.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Fortuna"
+    },
+    {
+      "arquivo": "simbolo-fundacao-construtor.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Fundação"
+    },
+    {
+      "arquivo": "simbolo-mares-praia.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Marés"
+    },
+    {
+      "arquivo": "simbolo-rebeldia-roqueiro.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Rebeldia"
+    },
+    {
+      "arquivo": "simbolo-renovacao-ano-novo.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Renovação"
+    },
+    {
+      "arquivo": "simbolo-resiliencia-musculacao.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Resiliência"
+    },
+    {
+      "arquivo": "simbolo-resoluto-inverno.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Resoluto"
+    },
+    {
+      "arquivo": "simbolo-sem-legado.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo sem Legado: carta vazia com círculo vazio"
+    },
+    {
+      "arquivo": "simbolo-sombras-gotico.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Sombras"
+    },
+    {
+      "arquivo": "simbolo-vinculo-festa.webp",
+      "pasta_no_zip": "03-simbolos-legados",
+      "categoria": "Simbolos dos Legados",
+      "onde_usar": "Menus/selecao de combinacao; como Secundario, menor no canto da carta de combate.",
+      "descricao": "Símbolo do Legado Vínculo"
+    },
+    {
+      "arquivo": "selo-agua.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Água"
+    },
+    {
+      "arquivo": "selo-botanico.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo Botânico"
+    },
+    {
+      "arquivo": "selo-fisico.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo Físico"
+    },
+    {
+      "arquivo": "selo-fogo.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Fogo"
+    },
+    {
+      "arquivo": "selo-gelo.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Gelo"
+    },
+    {
+      "arquivo": "selo-nao-elemental.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo Não Elemental"
+    },
+    {
+      "arquivo": "selo-raio.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Raio"
+    },
+    {
+      "arquivo": "selo-sagrado.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo Sagrado"
+    },
+    {
+      "arquivo": "selo-sorte.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Sorte"
+    },
+    {
+      "arquivo": "selo-terra.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Terra"
+    },
+    {
+      "arquivo": "selo-trevas.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Selo de Trevas"
+    },
+    {
+      "arquivo": "selos-elementais.webp",
+      "pasta_no_zip": "04-selos-elementais",
+      "categoria": "Selos elementais",
+      "onde_usar": "Tipo de dano em habilidades/menus e indicador de fraquezas num canto da tela (desenho sem fundo, a definir). NAO colocar embaixo do nome de cada inimigo.",
+      "descricao": "Prancha dos 11 símbolos elementais com nomes"
+    },
+    {
+      "arquivo": "icone-atitude-1-faisca-condutora.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 1 Mana: Faísca Condutora, raio simples amarelo"
+    },
+    {
+      "arquivo": "icone-atitude-2-passo-voltaico.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 2 Mana: Passo Voltaico, pegada elétrica"
+    },
+    {
+      "arquivo": "icone-atitude-3-raio-em-cadeia--atitude.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Variante aprovada: Raio em Cadeia (Atitude) + Atitude — raios amarelo/ciano transbordando no canto inferior direito, sem escrita"
+    },
+    {
+      "arquivo": "icone-atitude-3-raio-em-cadeia--rebeldia.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Variante aprovada: Raio em Cadeia (Atitude) + Rebeldia — paleta de fogo na imagem toda, chamas transbordando no canto inferior direito, sem escrita"
+    },
+    {
+      "arquivo": "icone-atitude-3-raio-em-cadeia--resiliencia.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Variante aprovada: Raio em Cadeia (Atitude) + Resiliência — paleta branco/azul/vermelho na imagem toda, impacto vermelho transbordando no canto inferior direito, sem escrita"
+    },
+    {
+      "arquivo": "icone-atitude-3-raio-em-cadeia--resoluto.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Variante aprovada: Raio em Cadeia (Atitude) + Resoluto — paleta do Resoluto na imagem toda, gelo transbordando no canto inferior direito, sem escrita"
+    },
+    {
+      "arquivo": "icone-atitude-3-raio-em-cadeia.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 3 Mana: Raio em Cadeia, elos de corrente com raios"
+    },
+    {
+      "arquivo": "icone-atitude-4-sobrecarga-em-rede.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 4 Mana: Sobrecarga em Rede, nós ligados em rede"
+    },
+    {
+      "arquivo": "icone-atitude-5-descarga-final.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 5 Mana: Descarga Final, rede explodindo em raios"
+    },
+    {
+      "arquivo": "icone-rebeldia-10-nova-flare.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 10 Mana: Nova Flare, explosão de estrela em chamas"
+    },
+    {
+      "arquivo": "icone-rebeldia-2-fagulha-rebelde.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 2 Mana: Fagulha Rebelde, chama de fogo simples"
+    },
+    {
+      "arquivo": "icone-rebeldia-4-incendio.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 4 Mana: Incêndio, parede de chamas se espalhando"
+    },
+    {
+      "arquivo": "icone-rebeldia-6-bola-de-fogo.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 6 Mana: Bola de Fogo, grande esfera de fogo"
+    },
+    {
+      "arquivo": "icone-rebeldia-8-combustao-controlada.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 8 Mana: Combustão Controlada, engrenagem em chamas"
+    },
+    {
+      "arquivo": "icone-resiliencia-1-aquecimento.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 10% HP: Aquecimento, haltere branco sobre fundo azul escuro"
+    },
+    {
+      "arquivo": "icone-resiliencia-2-serie-pesada.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 20% HP: Série Pesada, halteres azuis cruzados sobre fundo azul escuro"
+    },
+    {
+      "arquivo": "icone-resiliencia-3-no-pain-no-gain--atitude.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Variante salva por enquanto: No Pain, No Gain (Resiliência) + Atitude — coração e haltere do desenho-mestre na paleta amarelo/ciano da Atitude, raios transbordando no canto inferior direito, bordas pretas mantidas, sem escrita"
+    },
+    {
+      "arquivo": "icone-resiliencia-3-no-pain-no-gain.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 30% HP: No Pain No Gain, coração vermelho com curativo sobre haltere, fundo azul escuro"
+    },
+    {
+      "arquivo": "icone-resiliencia-4-falha-muscular.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 40% HP: Falha Muscular, peso rachado sobre fundo azul escuro"
+    },
+    {
+      "arquivo": "icone-resiliencia-5-corpo-no-limite.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 50% HP: Corpo no Limite, haltere pesado com energia vermelha sobre fundo azul escuro"
+    },
+    {
+      "arquivo": "icone-resoluto-1-lasca-de-gelo.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 1 Mana: Lasca de Gelo, lasca de gelo azul sobre fundo azul-marinho"
+    },
+    {
+      "arquivo": "icone-resoluto-2-muralha-fria.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 2 Mana: Muralha Fria, parede de blocos de gelo sobre fundo azul-marinho"
+    },
+    {
+      "arquivo": "icone-resoluto-3-cristais-de-gelo.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 3 Mana: Cristais de Gelo, dois cristais de gelo sobre fundo azul-marinho"
+    },
+    {
+      "arquivo": "icone-resoluto-4-nevasca-dirigida.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 4 Mana: Nevasca Dirigida, floco de neve com vento sobre fundo azul-marinho"
+    },
+    {
+      "arquivo": "icone-resoluto-5-sentenca-glacial.webp",
+      "pasta_no_zip": "05-icones-habilidades",
+      "categoria": "Icones de habilidade",
+      "onde_usar": "Menu de habilidades do turno, ao lado da descricao e do custo. O arquivo e SO o icone, sem escrita nenhuma dentro nem embaixo (custo/nome ficam na descricao ao lado). Cada icone e um arquivo separado (nunca folha com os 5). Variantes da mutavel: icone-{primario}-{custo}-{mutavel}--{secundario}.webp, 12 por mutavel; padrao aprovado em 14/12/2026 (paleta do Secundario na imagem toda + elemento dele transbordando do canto inferior direito, sem escrita). Salvas: Raio em Cadeia + Atitude/Resiliencia/Resoluto/Rebeldia (4/12).",
+      "descricao": "Ícone de 5 Mana: Sentença Glacial, grande cristal de gelo em círculo rúnico sobre fundo azul-marinho"
+    },
+    {
+      "arquivo": "cena-fixa-colorida.webp",
+      "pasta_no_zip": "06-referencias-e-paleta",
+      "categoria": "Referencias e paleta",
+      "onde_usar": "Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.",
+      "descricao": "Conceito de cena fixa colorida de rua, estilo quadrinhos/grafite"
+    },
+    {
+      "arquivo": "combate-omori-limpo.webp",
+      "pasta_no_zip": "06-referencias-e-paleta",
+      "categoria": "Referencias e paleta",
+      "onde_usar": "Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.",
+      "descricao": "Conceito de combate limpo estilo Omori: rua colorida, inimigos no centro, cartas dos personagens embaixo"
+    },
+    {
+      "arquivo": "combate-prototipos-4.webp",
+      "pasta_no_zip": "06-referencias-e-paleta",
+      "categoria": "Referencias e paleta",
+      "onde_usar": "Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.",
+      "descricao": "Quatro conceitos de tela de combate explorados"
+    },
+    {
+      "arquivo": "legados-todos-65.webp",
+      "pasta_no_zip": "06-referencias-e-paleta",
+      "categoria": "Referencias e paleta",
+      "onde_usar": "Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.",
+      "descricao": "Prancha com todas as 65 artes dos Legados"
+    },
+    {
+      "arquivo": "numeros-dano-paleta.webp",
+      "pasta_no_zip": "06-referencias-e-paleta",
+      "categoria": "Referencias e paleta",
+      "onde_usar": "Somente consulta/direcao visual. Nao e sprite de jogo. A paleta de dano se implementa pelos hex abaixo, nao recortando numeros da prancha.",
+      "descricao": "Prancha aprovada dos números de dano por elemento, padrão técnico pixel sem enfeites"
+    }
+  ],
+  "paleta_numeros_de_dano": [
+    "Fisico (cinza escuro fosco): #D1D5DB -> #8A9199 -> #4B5158",
+    "Sagrado (dourado brilhante): #FFF3B0 -> #FFC400 -> #E8890C",
+    "Nao Elemental (prateado brilhante): #FFFFFF -> #E8EEF5 -> #AEB9C6 -> #F8FAFC",
+    "Gelo: #A5F3FC -> #38BDF8 -> #818CF8",
+    "Raio (amarelo vivo + ciano, aprovado): #FFE600 -> #00E5FF -> #00E5A0",
+    "Fogo (amarelo/laranja vivo/vermelho): #FFEA00 -> #FF7A00 -> #E10600",
+    "Terra (cobre avermelhado/marrom): #E8A06A -> #B87333 -> #8C3B1B -> #5C2E14",
+    "Trevas (roxo/vinho escuro): #C084FC -> #7C3AED -> #581C3A",
+    "Botanico (verde, aprovado): #BEF264 -> #22C55E -> #15803D",
+    "Agua (azul com roxo na base): #67E8F9 -> #2563EB -> #7C3AED",
+    "Sorte (arco-iris, aprovado): #FF3B30 -> #FF9500 -> #FFCC00 -> #34C759 -> #0A84FF -> #BF5AF2"
+  ],
+  "exibicao_personagens": "Originais com dimensoes diferentes (Ren 640x960; Leo/Melody/Serah 640x1280; Melody Rebeldia 640x693). Exibir normalizando pela altura: mesma altura, pes na mesma baseline, sem cortar cabeca/pes, sem esticar (site usa moldura 1:2, base alinhada). Nao editar o arquivo original."
+}
