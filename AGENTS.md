@@ -2,6 +2,8 @@
 
 > **Leia este arquivo inteiro antes de escrever qualquer código.**
 > Este repositório é a fonte da verdade do **RPG Roguelite Urbano** de Matheus.
+> Repositório público (baixável sem login):
+> https://github.com/frogsteincroak-beep/RPG---Project-Legacy
 > Se você é uma IA (Claude ou outra) chamada para criar, continuar ou corrigir o
 > protótipo/jogo, seu trabalho é usar **o conteúdo e as imagens reais daqui** —
 > nunca inventar substitutos porque “não conseguiu baixar”.
@@ -16,8 +18,11 @@ com desenhos/placeholder no lugar. **Isso é falha de entrega, não solução.**
 
 Portanto:
 
-1. **Baixe/clone este repositório** (seção 2) e use os arquivos `.webp` originais
-   de `imagens/`. Eles são públicos no GitHub e baixáveis sem login.
+1. **Baixe/clone este repositório** (seção 2). Os arquivos `.webp` originais
+   ficam em `imagens/` (fonte da verdade, nunca editar) e as cópias de mesmo
+   nome/pasta, já no tamanho padrão de cada campo, ficam em
+   `imagens-padronizadas/` — **é essa pasta que o jogo usa** (seção 5.7).
+   O repositório é público e baixável sem login.
 2. **Nunca redesenhe, regenere, recolora, recorte de screenshot ou substitua**
    uma arte aprovada por desenho seu, quadrado colorido, letra, emoji, ícone
    genérico ou “sprite temporário” apresentado como final.
@@ -86,24 +91,25 @@ Portanto:
 
 ## 2. Como baixar tudo do GitHub (arquivos raw)
 
-Substitua `DONO`, `REPO` e `BRANCH` (geralmente `main`) pelos valores reais do
-repositório onde este arquivo está. **Não invente URL**: derive do endereço do
-repositório que você recebeu.
+Repositório público oficial:
+**https://github.com/frogsteincroak-beep/RPG---Project-Legacy** (branch `main`).
+Qualquer pessoa/IA baixa sem login. **Não invente URL**: use exatamente os
+endereços abaixo.
 
 ### Opção A — clonar tudo (recomendada para construir o jogo)
 
 ```bash
-git clone https://github.com/DONO/REPO.git
-cd REPO
+git clone https://github.com/frogsteincroak-beep/RPG---Project-Legacy.git
+cd RPG---Project-Legacy
 ```
 
-Isso baixa documento, Legados e as **107 imagens originais** de uma vez,
-byte a byte, sem login se o repositório for público.
+Isso baixa documento, Legados, as **107 imagens originais** de `imagens/` e
+as **101 cópias padronizadas** de `imagens-padronizadas/`, sem login.
 
 ### Opção B — baixar o ZIP do repositório
 
 ```text
-https://github.com/DONO/REPO/archive/refs/heads/BRANCH.zip
+https://github.com/frogsteincroak-beep/RPG---Project-Legacy/archive/refs/heads/main.zip
 ```
 
 ### Opção C — arquivo raw individual (texto ou imagem)
@@ -111,16 +117,17 @@ https://github.com/DONO/REPO/archive/refs/heads/BRANCH.zip
 O endereço “raw” serve o arquivo puro, sem a interface do GitHub:
 
 ```text
-https://raw.githubusercontent.com/DONO/REPO/BRANCH/AGENTS.md
-https://raw.githubusercontent.com/DONO/REPO/BRANCH/documento/04-gameplay.md
-https://raw.githubusercontent.com/DONO/REPO/BRANCH/imagens/personagens/ren-padrao.webp
-https://raw.githubusercontent.com/DONO/REPO/BRANCH/imagens/legados/leo-resiliencia-musculacao.webp
-https://raw.githubusercontent.com/DONO/REPO/BRANCH/imagens/icones/rebeldia/icone-rebeldia-6-bola-de-fogo.webp
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/AGENTS.md
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/documento/04-gameplay.md
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/imagens/personagens/ren-padrao.webp
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/imagens/legados/leo-resiliencia-musculacao.webp
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/imagens/icones/rebeldia/icone-rebeldia-6-bola-de-fogo.webp
+https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/imagens-padronizadas/personagens/ren-padrao.webp
 ```
 
 ```bash
 curl -L -o ren-padrao.webp \
-  https://raw.githubusercontent.com/DONO/REPO/BRANCH/imagens/personagens/ren-padrao.webp
+  https://raw.githubusercontent.com/frogsteincroak-beep/RPG---Project-Legacy/main/imagens/personagens/ren-padrao.webp
 ```
 
 Regras de download:
@@ -134,8 +141,10 @@ Regras de download:
   hotlink. Se usar URL raw no código, teste cada uma (seção 11).
 - Confira o que baixou: são **107 arquivos `.webp`** em `imagens/`
   (4 padrão + 48 roupas + 13 símbolos + 12 selos/prancha + 25 ícones/variantes
-  + 5 referências). Se a contagem não bater, o download está incompleto — refaça
-  antes de codar.
+  + 5 referências) e **101 `.webp`** em `imagens-padronizadas/` (52 personagens
+  640x1280 + 13 símbolos 512x512 + 11 selos 512x512 + 25 ícones 512x512;
+  as 6 referências/pranchas não têm cópia padronizada). Se a contagem não
+  bater, o download está incompleto — refaça antes de codar.
 
 ---
 
@@ -159,7 +168,10 @@ documento/                 ← o documento completo, uma aba por arquivo
   12-decisoes-e-pendencias.md ← confira por último, sempre
   13-contribuicoes.md
 legados/                   ← um arquivo por Legado (atitude.md … fluxo.md)
-imagens/                   ← 107 originais .webp (seção 5)
+imagens/                   ← 107 originais .webp (seção 5), NUNCA editar
+imagens-padronizadas/      ← 101 cópias no tamanho padrão de cada campo,
+                              mesma estrutura/nomes; É ESTA que o jogo usa
+                              (README.md e manifest-padronizadas.json dentro)
   personagens/             ← 4 artes padrão
   legados/                 ← 48 roupas + 13 símbolos
   icones/<legado>/         ← ícones de habilidade e variantes da mutável
@@ -218,8 +230,12 @@ como fonte de imagem ou de regra.
 ## 5. Onde cada imagem entra (caminhos exatos)
 
 Mantenha os nomes **exatamente** como estão: é pelo nome que documento,
-`imagens/manifest.json` e código se referenciam. Ao copiar para o projeto do
-jogo, mova as pastas inteiras sem renomear arquivos.
+`imagens/manifest.json` e código se referenciam. Os caminhos abaixo são os
+dos originais em `imagens/`; **no jogo, use o mesmo caminho trocando o prefixo
+para `imagens-padronizadas/`** (ex.:
+`imagens-padronizadas/personagens/ren-padrao.webp`), que já vem no tamanho
+padrão do campo (5.7). Ao copiar para o projeto do jogo, mova as pastas
+inteiras sem renomear arquivos.
 
 ### 5.1 Seleção de personagem — arte padrão (sem Legado)
 
@@ -398,18 +414,37 @@ imagens/artes-e-simbolos/legados-todos-65.webp         ← prancha das 65 artes
 Use como referência de layout/cor. Não recorte personagem, número ou ícone
 dessas pranchas para usar no jogo.
 
-### 5.7 Exibição padronizada dos personagens (qualidade e tamanho)
+### 5.7 Tamanhos padronizados (use `imagens-padronizadas/`)
 
-Os originais têm dimensões diferentes (Ren 640×960; Leo/Melody/Serah 640×1280;
-Melody da Rebeldia 640×693). Ao exibir (seleção, cartas, galerias):
+Os originais têm dimensões diferentes por campo (Ren 640x960; Leo/Melody/Serah
+640x1280; Melody da Rebeldia 640x693; símbolos 480x480 e um 480x320; selos
+300x300; ícones de 394 a 1600px). Para ninguém precisar corrigir escala na
+engine/CSS — e para o Ren não ficar menor que os outros — o repositório traz
+`imagens-padronizadas/`, espelhando pastas e nomes de `imagens/`:
 
-- Normalize **pela altura**: os quatro com a **mesma altura visual**, **pés
-  alinhados na mesma baseline**, sem cortar cabeça nem pés, sem esticar.
-  Referência do site: moldura **1:2** com a base alinhada.
-- Isso é regra de **apresentação** (CSS/engine), nunca de edição do arquivo:
-  não redimensione, não corte e não “corrija” o original.
-- Em pixel art, desative suavização ao escalar (`image-rendering: pixelated`
-  no web; filtro nearest na engine) para não borrar o traço.
+| Campo | Quantidade | Padrão |
+|---|---:|---|
+| Personagens (padrão + roupas) | 52 | **640x1280**, mesma altura visual, pés na base |
+| Símbolos dos Legados (+ sem Legado) | 13 | **512x512** |
+| Selos elementais | 11 | **512x512** |
+| Ícones de habilidade (+ variantes) | 25 | **512x512**, ícone inteiro, sem escrita |
+
+- **No jogo, carregue sempre de `imagens-padronizadas/`** (seleção, cartas,
+  símbolo do Secundário, menu de habilidades, selos). Todos já têm o mesmo
+  tamanho por campo: exiba na mesma caixa, sem `object-fit` corretivo, sem
+  esticar e sem cortar cabeça/pés.
+- Como foi feito (detalhe em `imagens-padronizadas/README.md` e
+  `manifest-padronizadas.json`): personagens normalizados **pela altura**
+  (Ren e Melody Rebeldia ampliados proporcionalmente até a altura dos demais,
+  aparando só o excesso de fundo lateral; as 38 artes já 640x1280 são cópias
+  idênticas); símbolos/selos/ícones em escala proporcional com pad da cor de
+  fundo amostrada — o ícone retangular da variante No Pain, No Gain + Atitude
+  foi preservado inteiro, sem corte.
+- `imagens/` continua sendo a **fonte da verdade**: originais intactos, nunca
+  editar, nunca substituir a partir das cópias padronizadas. As 6
+  referências/pranchas (5.6) existem só em `imagens/`.
+- Em pixel art, desative suavização ao escalar na tela (`image-rendering:
+  pixelated` no web; filtro nearest na engine) para não borrar o traço.
 - Três peças estão **“por enquanto”** (símbolo sem Legado, símbolo do Fluxo,
   Serah Rebeldia): use como estão e sinalize; não redesenhe por conta própria.
 
@@ -536,14 +571,16 @@ jogo/
     dados-legados.js      ← gerado/conferido a partir de legados/*.md
     combate.js            ← CTB, turnos, resolução de habilidades/status
     hud.js                ← cartas, CTB, menu de habilidades, números de dano
-  imagens/                ← CÓPIA INTEIRA de imagens/ deste repositório,
-                              mesmos nomes e pastas (personagens/, legados/,
-                              icones/, artes-e-simbolos/)
+  imagens/                ← CÓPIA INTEIRA de imagens-padronizadas/ deste
+                              repositório, mesmos nomes e pastas
+                              (personagens/, legados/, icones/,
+                              artes-e-simbolos/) — tamanhos já padronizados
 ```
 
 Ordem de construção (não pule etapas):
 
-1. **Baixar e conferir os assets** (seção 2): 107 `.webp`, nomes intactos.
+1. **Baixar e conferir os assets** (seção 2): 107 `.webp` originais +
+   101 padronizadas, nomes intactos.
 2. **Regras globais** (`documento/04-gameplay.md`): CTB/prontidão, Mana/HP,
    status/reações, ordem de resolução, anti-loop.
 3. **HUD de combate** (seção 6) já com as artes reais nas cartas.
@@ -601,7 +638,9 @@ Antes de dizer que qualquer parte está pronta, confira e **mostre evidência**
 
 **Assets**
 
-- [ ] Repositório clonado/baixado; **107 `.webp`** presentes, nomes intactos.
+- [ ] Repositório clonado/baixado; **107 `.webp`** originais e **101
+      padronizadas** presentes, nomes intactos; jogo carregando de
+      `imagens-padronizadas/` (640x1280 / 512x512 por campo).
 - [ ] Cada imagem usada responde **200** (web) ou existe no disco (local),
       com tamanho > 0 e dimensões naturais > 0
       (ex.: no navegador, `img.naturalWidth > 0` para todas as `<img>`;
@@ -612,7 +651,7 @@ Antes de dizer que qualquer parte está pronta, confira e **mostre evidência**
 
 **Telas**
 
-- [ ] Seleção mostra as 4 artes padrão (`imagens/personagens/*-padrao.webp`),
+- [ ] Seleção mostra as 4 artes padrão (`imagens-padronizadas/personagens/*-padrao.webp`),
       mesma altura, pés alinhados, sem corte.
 - [ ] Combate mostra, em cada carta, a roupa do Primário equipado (5.2),
       símbolo do Secundário menor no canto (5.3), nome, HP em barra e

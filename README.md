@@ -2,10 +2,14 @@
 
 Projeto de RPG roguelite urbano por turnos (CTB) de Matheus: 4 protagonistas (Ren, Leo, Melody, Serah), 12 Legados/Roupas combináveis Primário+Secundário (A+B ≠ B+A), 144 combinações/ressonâncias ordenadas.
 
+Repositório público, baixável sem login: https://github.com/frogsteincroak-beep/RPG---Project-Legacy
+(clone ou baixe o ZIP; guia completo para IA em `AGENTS.md`).
+
 ## Como está organizado
 - `documento/` — as 12 abas do documento completo, um arquivo por aba, mais Contribuições.
 - `legados/` — um arquivo por Legado: passiva, mutável, 12 ressonâncias, habilidades por custo e pendências.
-- `imagens/` — 107 imagens originais .webp (personagens padrão, roupas, símbolos, selos elementais, ícones por Legado, referências/HUD), sem recompressão, com `LEIAME-GUIA-IA.txt` e `manifest.json`.
+- `imagens/` — 107 imagens originais .webp (personagens padrão, roupas, símbolos, selos elementais, ícones por Legado, referências/HUD), sem recompressão, com `LEIAME-GUIA-IA.txt` e `manifest.json`. Fonte da verdade: não editar.
+- `imagens-padronizadas/` — 101 cópias no tamanho padrão de cada campo, mesma estrutura/nomes: personagens 640x1280 (52, mesma altura visual e pés alinhados, incluindo Ren e Melody Rebeldia), símbolos 512x512 (13), selos elementais 512x512 (11) e ícones de habilidade 512x512 (25). **É esta pasta que o jogo deve usar**; detalhe em `imagens-padronizadas/README.md`.
 - `animacoes/` — frames/GIFs aprovados por Legado (ainda nenhum aprovado).
 - `contribuicoes/` — material novo aguardando aprovação.
 - `site/` — vitrine estática para GitHub Pages, gerada a partir destes arquivos. A fonte da verdade são os arquivos do repositório, não o site.

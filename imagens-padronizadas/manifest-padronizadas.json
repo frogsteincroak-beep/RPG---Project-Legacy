@@ -1,0 +1,820 @@
+{
+  "repositorio_publico": "https://github.com/frogsteincroak-beep/RPG---Project-Legacy",
+  "total_padronizadas": 101,
+  "padroes": {
+    "personagem": "640x1280, altura visual normalizada, pes na base",
+    "simbolo": "512x512",
+    "selo-elemental": "512x512",
+    "icone-habilidade": "512x512, icone inteiro preservado (fit+pad)"
+  },
+  "arquivos": [
+    {
+      "categoria": "personagem",
+      "original": "imagens/personagens/leo-padrao.webp",
+      "padronizada": "imagens-padronizadas/personagens/leo-padrao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/personagens/melody-padrao.webp",
+      "padronizada": "imagens-padronizadas/personagens/melody-padrao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/personagens/ren-padrao.webp",
+      "padronizada": "imagens-padronizadas/personagens/ren-padrao.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/personagens/serah-padrao.webp",
+      "padronizada": "imagens-padronizadas/personagens/serah-padrao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-atitude-futurista.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-atitude-futurista.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-cultivo-fazendeiro.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-cultivo-fazendeiro.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-fluxo-streetwear.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-fluxo-streetwear.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-fortuna-terno.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-fortuna-terno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-fundacao-construtor.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-fundacao-construtor.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-mares-praia.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-mares-praia.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-rebeldia-roqueiro.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-rebeldia-roqueiro.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-renovacao-ano-novo.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-renovacao-ano-novo.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-resiliencia-musculacao.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-resiliencia-musculacao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-resoluto-inverno.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-resoluto-inverno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-sombras-gotico.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-sombras-gotico.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/leo-vinculo-festa.webp",
+      "padronizada": "imagens-padronizadas/legados/leo-vinculo-festa.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-atitude-futurista.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-atitude-futurista.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-cultivo-fazendeiro.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-cultivo-fazendeiro.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-fluxo-streetwear.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-fluxo-streetwear.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-fortuna-terno.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-fortuna-terno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-fundacao-construtor.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-fundacao-construtor.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-mares-praia.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-mares-praia.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-rebeldia-roqueiro.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-rebeldia-roqueiro.webp",
+      "antes": "640x693",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-renovacao-ano-novo.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-renovacao-ano-novo.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-resiliencia-musculacao.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-resiliencia-musculacao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-resoluto-inverno.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-resoluto-inverno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-sombras-gotico.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-sombras-gotico.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/melody-vinculo-festa.webp",
+      "padronizada": "imagens-padronizadas/legados/melody-vinculo-festa.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-atitude-futurista.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-atitude-futurista.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-cultivo-fazendeiro.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-cultivo-fazendeiro.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-fluxo-streetwear.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-fluxo-streetwear.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-fortuna-terno.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-fortuna-terno.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-fundacao-construtor.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-fundacao-construtor.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-mares-praia.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-mares-praia.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-rebeldia-roqueiro.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-rebeldia-roqueiro.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-renovacao-ano-novo.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-renovacao-ano-novo.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-resiliencia-musculacao.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-resiliencia-musculacao.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-resoluto-inverno.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-resoluto-inverno.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-sombras-gotico.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-sombras-gotico.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/ren-vinculo-festa.webp",
+      "padronizada": "imagens-padronizadas/legados/ren-vinculo-festa.webp",
+      "antes": "640x960",
+      "depois": "640x1280",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-atitude-futurista.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-atitude-futurista.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-cultivo-fazendeiro.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-cultivo-fazendeiro.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-fluxo-streetwear.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-fluxo-streetwear.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-fortuna-terno.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-fortuna-terno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-fundacao-construtor.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-fundacao-construtor.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-mares-praia.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-mares-praia.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-rebeldia-roqueiro.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-rebeldia-roqueiro.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-renovacao-ano-novo.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-renovacao-ano-novo.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-resiliencia-musculacao.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-resiliencia-musculacao.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-resoluto-inverno.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-resoluto-inverno.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-sombras-gotico.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-sombras-gotico.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "personagem",
+      "original": "imagens/legados/serah-vinculo-festa.webp",
+      "padronizada": "imagens-padronizadas/legados/serah-vinculo-festa.webp",
+      "antes": "640x1280",
+      "depois": "640x1280",
+      "metodo": "copia-identica"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-atitude-futurista.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-atitude-futurista.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-cultivo-fazendeiro.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-cultivo-fazendeiro.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-fluxo-streetwear.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-fluxo-streetwear.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-fortuna-terno.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-fortuna-terno.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-fundacao-construtor.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-fundacao-construtor.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-mares-praia.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-mares-praia.webp",
+      "antes": "480x320",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-rebeldia-roqueiro.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-rebeldia-roqueiro.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-renovacao-ano-novo.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-renovacao-ano-novo.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-resiliencia-musculacao.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-resiliencia-musculacao.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-resoluto-inverno.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-resoluto-inverno.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-sem-legado.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-sem-legado.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-sombras-gotico.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-sombras-gotico.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "simbolo",
+      "original": "imagens/legados/simbolo-vinculo-festa.webp",
+      "padronizada": "imagens-padronizadas/legados/simbolo-vinculo-festa.webp",
+      "antes": "480x480",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-agua.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-agua.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-botanico.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-botanico.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-fisico.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-fisico.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-fogo.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-fogo.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-gelo.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-gelo.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-nao-elemental.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-nao-elemental.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-raio.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-raio.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-sagrado.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-sagrado.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-sorte.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-sorte.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-terra.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-terra.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "selo-elemental",
+      "original": "imagens/artes-e-simbolos/selo-trevas.webp",
+      "padronizada": "imagens-padronizadas/artes-e-simbolos/selo-trevas.webp",
+      "antes": "300x300",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-1-faisca-condutora.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-1-faisca-condutora.webp",
+      "antes": "474x474",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-2-passo-voltaico.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-2-passo-voltaico.webp",
+      "antes": "474x474",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-3-raio-em-cadeia--atitude.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-3-raio-em-cadeia--atitude.webp",
+      "antes": "1600x1600",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-3-raio-em-cadeia--rebeldia.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-3-raio-em-cadeia--rebeldia.webp",
+      "antes": "1600x1600",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-3-raio-em-cadeia--resiliencia.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-3-raio-em-cadeia--resiliencia.webp",
+      "antes": "1600x1600",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-3-raio-em-cadeia--resoluto.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-3-raio-em-cadeia--resoluto.webp",
+      "antes": "1600x1600",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-3-raio-em-cadeia.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-3-raio-em-cadeia.webp",
+      "antes": "474x474",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-4-sobrecarga-em-rede.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-4-sobrecarga-em-rede.webp",
+      "antes": "474x474",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/atitude/icone-atitude-5-descarga-final.webp",
+      "padronizada": "imagens-padronizadas/icones/atitude/icone-atitude-5-descarga-final.webp",
+      "antes": "474x474",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/rebeldia/icone-rebeldia-10-nova-flare.webp",
+      "padronizada": "imagens-padronizadas/icones/rebeldia/icone-rebeldia-10-nova-flare.webp",
+      "antes": "524x524",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/rebeldia/icone-rebeldia-2-fagulha-rebelde.webp",
+      "padronizada": "imagens-padronizadas/icones/rebeldia/icone-rebeldia-2-fagulha-rebelde.webp",
+      "antes": "500x500",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/rebeldia/icone-rebeldia-4-incendio.webp",
+      "padronizada": "imagens-padronizadas/icones/rebeldia/icone-rebeldia-4-incendio.webp",
+      "antes": "500x500",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/rebeldia/icone-rebeldia-6-bola-de-fogo.webp",
+      "padronizada": "imagens-padronizadas/icones/rebeldia/icone-rebeldia-6-bola-de-fogo.webp",
+      "antes": "512x512",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/rebeldia/icone-rebeldia-8-combustao-controlada.webp",
+      "padronizada": "imagens-padronizadas/icones/rebeldia/icone-rebeldia-8-combustao-controlada.webp",
+      "antes": "518x518",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-1-aquecimento.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-1-aquecimento.webp",
+      "antes": "394x394",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-2-serie-pesada.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-2-serie-pesada.webp",
+      "antes": "394x394",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-3-no-pain-no-gain--atitude.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-3-no-pain-no-gain--atitude.webp",
+      "antes": "1344x1728",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-3-no-pain-no-gain.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-3-no-pain-no-gain.webp",
+      "antes": "394x394",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-4-falha-muscular.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-4-falha-muscular.webp",
+      "antes": "394x394",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resiliencia/icone-resiliencia-5-corpo-no-limite.webp",
+      "padronizada": "imagens-padronizadas/icones/resiliencia/icone-resiliencia-5-corpo-no-limite.webp",
+      "antes": "394x394",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resoluto/icone-resoluto-1-lasca-de-gelo.webp",
+      "padronizada": "imagens-padronizadas/icones/resoluto/icone-resoluto-1-lasca-de-gelo.webp",
+      "antes": "483x483",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resoluto/icone-resoluto-2-muralha-fria.webp",
+      "padronizada": "imagens-padronizadas/icones/resoluto/icone-resoluto-2-muralha-fria.webp",
+      "antes": "490x490",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resoluto/icone-resoluto-3-cristais-de-gelo.webp",
+      "padronizada": "imagens-padronizadas/icones/resoluto/icone-resoluto-3-cristais-de-gelo.webp",
+      "antes": "483x483",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resoluto/icone-resoluto-4-nevasca-dirigida.webp",
+      "padronizada": "imagens-padronizadas/icones/resoluto/icone-resoluto-4-nevasca-dirigida.webp",
+      "antes": "499x499",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    },
+    {
+      "categoria": "icone-habilidade",
+      "original": "imagens/icones/resoluto/icone-resoluto-5-sentenca-glacial.webp",
+      "padronizada": "imagens-padronizadas/icones/resoluto/icone-resoluto-5-sentenca-glacial.webp",
+      "antes": "493x493",
+      "depois": "512x512",
+      "metodo": "redimensionada-padronizada"
+    }
+  ]
+}
